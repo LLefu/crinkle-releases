@@ -1,0 +1,1 @@
+Object.defineProperty(exports,Symbol.toStringTag,{value:`Module`});const e=require("./bundle-ePadtPHG.js");exports.GamePage=e.t,exports.Icon=e.n,exports.SidebarTeam=e.r,exports.changelog=e.i,exports.hostApi=e.a,exports.name=e.o,exports.setup=e.s,exports.start=e.c,exports.version=e.l;
