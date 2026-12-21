@@ -1,0 +1,21 @@
+{
+  "version": "0.2.6",
+  "hostApi": 1,
+  "main": "game.js",
+  "files": {
+    "bundle-CO4OCZl0.js": "dc7961f7e0a8e17517762d591c4e571b0d009b9fe8411b242845114e4533bff9",
+    "duel-CkR0_RUD.js": "51cb57bc314d4ec0e952ecd71d292e0dce6c50f654c34cf6832e848b4c6d8bb7",
+    "encounterState-9oJ_FX1C.js": "5979fbc4f5383e55ca2f55a40ca6eed21f891b9c2b2c880c52e366527ad55376",
+    "engine-CMDe5xSe.js": "5dc44c8511e2ee8b87bc65a0b8d8ec4c290a4d32b9a05e02e505b29c2b1e039b",
+    "field-hmVHG6Lh.js": "3f70e375fc7122daa08c67d62cc127913dcadda78698952b6dc3b9e1bd8a7497",
+    "fx-DJkm2mxy.js": "2d105169d7136123ed101c9dada14b4f46078f3121645052c13d52da7bfd9e9d",
+    "game.css": "a7b7573974a162b118a9480e1bb6d9e760e0463837075869a2fcac9de8844037",
+    "game.js": "b5a6db85fd74de32737a1225ec5b1df8987eb47f4682f11cbbe629a4d310d797",
+    "items-Cn6V7PYK.js": "6a3ae921b409b76146acfec5a67c4c999caa43c83f49ba9e8523a1055950175e",
+    "module-C0_86omn.js": "80fd4dfa76398874bc962c8e72596ee884e30266098d49d40f3104e7aa1149c1",
+    "name-BgcRNy2w.js": "ed17562f2b0eec916e460119415254851909c65ce89bd0b3ff31cbc82d2352a2",
+    "play-mx7TsDPl.js": "0e0f6d50339d164a89036736d6ea264891315d0ff248028d610ba0ad1d386bb6",
+    "shared-C4O9egVS.js": "d8e43f3aef294d01eea734d17b3b577f02880b4f618c7cebb505fa1c8cc71312"
+  },
+  "builtAt": "2026-12-21T16:41:10.872Z"
+}
