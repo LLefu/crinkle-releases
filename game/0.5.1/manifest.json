@@ -1,0 +1,23 @@
+{
+  "version": "0.5.1",
+  "hostApi": 1,
+  "main": "game.js",
+  "files": {
+    "bundle-C6VAMnBP.js": "666bfa25dfbd4e89da3676fb2d26328a2d7debef07873cda11e3c32105c964ce",
+    "duel-BI_QmYBu.js": "ec6c245bb034e26724a9d489fbd136ce8d5ef789fc995d37b56d36193e297866",
+    "encounterState-ByiG8oZ7.js": "667e10fa0c15b43a41a173920e988569270bc04627333e0f21cf31280290682d",
+    "engine-B-OqvfyK.js": "77fec4df546c53b6c73c14c2a767e999cbc458dc99aa940c441ab360871bb097",
+    "field-hmVHG6Lh.js": "3f70e375fc7122daa08c67d62cc127913dcadda78698952b6dc3b9e1bd8a7497",
+    "files-DOCWLFJZ.js": "39bf503239f113b71fa7025971e9be9517c256617e2ffb07dc8bbd59c1d697bd",
+    "fx-DJkm2mxy.js": "2d105169d7136123ed101c9dada14b4f46078f3121645052c13d52da7bfd9e9d",
+    "game.css": "298d5772964529f2502158e74632938fc4a9c31bf4069cf0288605941816f3b1",
+    "game.js": "19e44a6a775c4c1aae438255024d4f1a8760adc0e4657696280938cb10d29148",
+    "module-C0_86omn.js": "80fd4dfa76398874bc962c8e72596ee884e30266098d49d40f3104e7aa1149c1",
+    "musicFiles-D6cjghfE.js": "6c4515f1d1126091341f173acb63bc3603d360ce0688b920e37bad0b5f65954d",
+    "name-BgcRNy2w.js": "ed17562f2b0eec916e460119415254851909c65ce89bd0b3ff31cbc82d2352a2",
+    "play-jvIojl7U.js": "cf6acfcfd256251fcb809479a7ad6fdb0e83df8b7135bd43de6a3a228d57f00d",
+    "shared-7b4V7wTU.js": "d57c74cfbf7a03d3ce0b94f0e00a94f3291acde44a61e89bb8851f35bce581c7",
+    "tally-dL0e9vng.js": "8d824b8c30293b65121005b7d1cdbfbb63c96a3b26cdd8c61bec37fe2df13689"
+  },
+  "builtAt": "2026-12-22T13:03:19.510Z"
+}
