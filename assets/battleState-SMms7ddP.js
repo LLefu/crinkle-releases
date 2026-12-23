@@ -1,0 +1,1 @@
+export{S as inBattle,w as maxHpOf}from"./entry-Cwc2Oz-J.js";

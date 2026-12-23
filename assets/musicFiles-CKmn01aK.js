@@ -1,0 +1,1 @@
+var e=new URL(`duel-CCaRGldf.m4a`,import.meta.url).href,t=new URL(`duelVictory-CuYN14Mo.m4a`,import.meta.url).href,n=new URL(`victory-C-WAsC8W.m4a`,import.meta.url).href,r=new URL(`wild-CzIdirDC.m4a`,import.meta.url).href,i=Object.assign({"./music/duel.m4a":e,"./music/duelVictory.m4a":t,"./music/victory.m4a":n,"./music/wild.m4a":r});export{i as MUSIC_FILES};

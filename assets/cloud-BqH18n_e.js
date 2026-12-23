@@ -1,0 +1,1 @@
+export{J as tellGift}from"./entry-Cwc2Oz-J.js";
