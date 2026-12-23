@@ -1,0 +1,26 @@
+{
+  "version": "0.6.1",
+  "hostApi": 1,
+  "main": "game.js",
+  "files": {
+    "bundle-HWs8XQtI.js": "d4a31e5ad863a944e72c5d5246dcf06a7decfaeb7c14573b9c97a53c387e71d4",
+    "cloud-DzWv_StW.js": "08f6aa1e8e9b62d2cc2f8b0cd9fd2853962ab8528873961528118fb8998f178e",
+    "duel-BDrF-EDr.js": "6eeae5626fd09cc5d43b008c57ec9cbb97461e9a863e523451e7a37aaf840f9e",
+    "encounterState-DZT2E1ma.js": "93ebe6b02cf1346df1f0d941a9998475e56e2ed2b0b815c61f7be4b57492ebf8",
+    "engine-CdpQGvjO.js": "caf4bfa1dd75e5158b0848830bec9f6e04744efa66aed0a30f10648ad6a48166",
+    "field-BITgAp0u.js": "ed2b207ad8b5d2101dcee2a7718e6812473b5abb78c93aaac0ffe8e682c06f7a",
+    "files-DOCWLFJZ.js": "39bf503239f113b71fa7025971e9be9517c256617e2ffb07dc8bbd59c1d697bd",
+    "fx-CfYP8RVd.js": "095e7819eec9aa4c1711e70a8f7f128bd1eda35d35cda2c4d155443c29bce322",
+    "game.css": "17ef8f046c028999265d2878475287035dbf219dbe2cf7043e6808b910809aad",
+    "game.js": "cc3fcdaa582b3c15a7a7cd93997a3a483fdb90147c24fee79f3627ea0b4d3489",
+    "module-BcJsDwiH.js": "c6e6edc3747fb41b70d1f0312e7d1c5642007657e91866df0634266ac393a745",
+    "musicFiles-D6cjghfE.js": "6c4515f1d1126091341f173acb63bc3603d360ce0688b920e37bad0b5f65954d",
+    "name-CWnXV0wG.js": "17d4fa8d12a1c8b214e666873c9abc8b5d06e0d7118b4927449566ddab8bbf27",
+    "play-DjdE3Epq.js": "9cea7b2e292b710e09c4dcc28139ecc30b3bb2052bcf64ab8d8879ed21d70e56",
+    "rolldown-runtime-0_a-HIX2.js": "cd125e22c0f6816b4b34877db496ca99e350c69c215b57f8975d31909c69213d",
+    "tally-C57cuniB.js": "43d5c5549db7a43706c75817f45750762ee1f30dd8799d91f5c599d5a06e9080",
+    "teamDuel-wc9dIIWJ.js": "53e526b4585d650b5899077edf22a95944fd018b4fb772623b7de1422c468e40",
+    "trainer-Co2HvvSI.js": "5c6fab5efe431563debe2d32c9e8f28a2e1961ebaacb5061f1a0a1d8248dfc59"
+  },
+  "builtAt": "2026-12-23T16:47:12.970Z"
+}
