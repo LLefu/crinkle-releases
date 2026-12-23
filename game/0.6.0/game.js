@@ -1,0 +1,1 @@
+Object.defineProperty(exports,Symbol.toStringTag,{value:`Module`});const e=require("./bundle-5Sy8kloj.js");exports.GamePage=e.t,exports.Icon=e.n,exports.SidebarTeam=e.r,exports.busy=e.i,exports.changelog=e.a,exports.hostApi=e.o,exports.name=e.s,exports.setup=e.c,exports.start=e.l,exports.version=e.u;
