@@ -1,0 +1,1 @@
+Object.defineProperty(exports,Symbol.toStringTag,{value:`Module`});const e=require("./bundle-BdKZBw40.js");exports.GamePage=e.t,exports.Icon=e.n,exports.SidebarTeam=e.r,exports.busy=e.i,exports.changelog=e.a,exports.goUp=e.f,exports.hostApi=e.o,exports.name=e.s,exports.setup=e.c,exports.start=e.l,exports.version=e.u;
