@@ -1,6 +1,11 @@
 {
   "versions": [
     {
+      "version": "0.8.0",
+      "hostApi": 1,
+      "path": "0.8.0"
+    },
+    {
       "version": "0.7.0",
       "hostApi": 1,
       "path": "0.7.0"
