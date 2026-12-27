@@ -1,0 +1,1 @@
+Object.defineProperty(exports,Symbol.toStringTag,{value:`Module`});const e=require("./bundle-UsByibFY.js");exports.BarControls=e.t,exports.GamePage=e.n,exports.Icon=e.r,exports.SidebarTeam=e.i,exports.busy=e.a,exports.changelog=e.o,exports.goUp=e.f,exports.hostApi=e.s,exports.name=e.c,exports.setup=e.l,exports.start=e.u,exports.version=e.d;
