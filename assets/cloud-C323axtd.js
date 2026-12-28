@@ -1,0 +1,1 @@
+export{J as tellGift}from"./entry-CyYTOHAJ.js";
